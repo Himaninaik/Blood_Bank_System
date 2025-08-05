@@ -18,10 +18,10 @@ function Sidebar(){
         <FaTint className="icon" />
         <span className="text"><Link to='/AdminDashboard' className="text">BLOOD DETAILS</Link></span>
       </div>
-      <div className="nav-item" title="Create">
+      {/* <div className="nav-item" title="Create">
         <FaPlus className="icon" />
         <span className="text"><Link to='/Create' className="text">CREATE</Link></span>
-      </div>
+      </div> */}
      
 
       <div className="nav-item" title="Blood Details Count">

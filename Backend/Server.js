@@ -41,7 +41,23 @@ app.post('/Signup',(req,res)=>{
         return res.json(data);
     })
 })
-
+// userlogin  to ftech
+app.post('/Login',(req,res)=>{
+    const sql = "SELECT * FROM signup WHERE user_email= ? AND user_password= ?";
+    
+    db.query(sql,[req.body.user_email,req.body.user_password],(err,data)=>{
+        if(err){
+            console.error("Error executing SQL query:", err);
+            return res.json("error");
+        }
+        if(data.length>0){
+            return res.json("success");
+        }
+        else{
+            return res.json("fail");
+        }
+    })
+    })
 // admin dashboard
 app.get('/admindashboard',(req,res)=>{
     const sql="SELECT *FROM patient";
